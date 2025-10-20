@@ -1,9 +1,6 @@
+![G3mFOL1W4AEGgL-](https://github.com/user-attachments/assets/fdaa3a7a-c185-485c-aba2-59ef6eab9028)
 
-Sistem Gereksinimleri
-
-Linux (Ubuntu 20, 22, 24)
-
-Spot Agent Kurulum Rehberi (Ubuntu)
+Spot Agent Kurulum Rehberi (Ubuntu) Linux (Ubuntu 20, 22, 24)
 
 Kuruluma geçmeden önce terminali arka planda çalıştırmak için screen kurulumu gerçekleştirelim.
 
