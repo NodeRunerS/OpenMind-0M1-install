@@ -34,7 +34,11 @@ git clone https://github.com/openmind/OM1.git
 cd OM1
 git submodule update --init
 ```
+
+<img width="814" height="102" alt="Ekran Resmi 2025-10-21 01 48 40" src="https://github.com/user-attachments/assets/1dfeb41d-584b-4a31-aba7-c7adbd02f810" />
+
 Sanal Ortam Oluşturma
+
 ```bash
 uv venv
 ```
@@ -57,7 +61,8 @@ cd ~/OM1
 mv env.example .env
 nano .env
 ```
-<img width="608" height="167" alt="Ekran Resmi 2025-10-21 00 44 45" src="https://github.com/user-attachments/assets/3c247074-84ee-470b-89c0-e63a671483f9" />
+<img width="641" height="161" alt="Ekran Resmi 2025-10-21 01 49 46" src="https://github.com/user-attachments/assets/6564f808-539e-4409-bf91-0ae216c7ca67" />
+
 
 CTRL + X ardından Y ve enter tuşu ile kaydedip çıkın.
 
@@ -104,4 +109,23 @@ uv run src/run.py spot
 ```
 
 Komutunu kullanabilirsiniz.
+
+Silmek isterseniz
+
+Sanal ortamları kaldırma
+
+```bash
+cd ~
+rm -rf ~/OM1
+rm -rf .venv
+rm -rf ~/.cache/uv
+```
+
+Projeyi silme
+
+```bash
+cd ~
+rm -rf ~/OM1
+```
+
 
