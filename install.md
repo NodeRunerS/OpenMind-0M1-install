@@ -2,6 +2,7 @@
 Sistem Gereksinimleri
 ​
 Operating System
+
 Linux (Ubuntu 20, 22, 24)
 
 Spot Agent Kurulum Rehberi (Ubuntu)
